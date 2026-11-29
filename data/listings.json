@@ -32,36 +32,6 @@
   "title": "4.5 חדרים ברחוב דרך הציונות 5, ראש העין"
  },
  {
-  "id": "tbu67l",
-  "oldId": "8ff47a",
-  "kind": "rent",
-  "status": "להשכרה",
-  "city": "קרית אונו",
-  "hood": "קראון",
-  "street": "לוי אשכול",
-  "rooms": "5",
-  "floor": "9",
-  "sqm": "120",
-  "features": [
-   "מרפסת",
-   "ממ\"ד",
-   "מחסן",
-   "מעלית",
-   "2 חניות"
-  ],
-  "desc": "5 חדרים בקומה גבוהה, מטבח משודרג וחדר הורים מרווח. 2 חניות, לטווח ארוך.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/14BwE_wGBe8b_6Lonk4NAaxFka6eRFCTo=w1600",
-   "https://lh3.googleusercontent.com/d/1aSj8uC6zwhYecDm9VNMLxgbpylWkh_TX=w1600",
-   "https://lh3.googleusercontent.com/d/1BVBCwfFRUMy53kN6ZCSlK0vBP8pHfpoy=w1600",
-   "https://lh3.googleusercontent.com/d/1lKoU9CK9vwgnQJBD5HZqLXwiPMR6JCHf=w1600",
-   "https://lh3.googleusercontent.com/d/17Mv1Ndx-CLVBdaM3mZHuqnhSjo_16mYa=w1600",
-   "https://lh3.googleusercontent.com/d/1wEYLoMSGmkDUrv6BLrq7X5j000uDVGQW=w1600"
-  ],
-  "date": "",
-  "title": "5 חדרים ברחוב לוי אשכול, קרית אונו"
- },
- {
   "id": "4h2rv4",
   "oldId": "8df65e",
   "kind": "rent",
@@ -316,6 +286,36 @@
   ],
   "date": "",
   "title": "6 חדרים ברחוב זליג בס, פתח תקווה"
+ },
+ {
+  "id": "tbu67l",
+  "oldId": "8ff47a",
+  "kind": "rent",
+  "status": "להשכרה",
+  "city": "קרית אונו",
+  "hood": "קראון",
+  "street": "לוי אשכול",
+  "rooms": "5",
+  "floor": "9",
+  "sqm": "120",
+  "features": [
+   "מרפסת",
+   "ממ\"ד",
+   "מחסן",
+   "מעלית",
+   "2 חניות"
+  ],
+  "desc": "5 חדרים בקומה גבוהה, מטבח משודרג וחדר הורים מרווח. 2 חניות, לטווח ארוך.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/14BwE_wGBe8b_6Lonk4NAaxFka6eRFCTo=w1600",
+   "https://lh3.googleusercontent.com/d/1aSj8uC6zwhYecDm9VNMLxgbpylWkh_TX=w1600",
+   "https://lh3.googleusercontent.com/d/1BVBCwfFRUMy53kN6ZCSlK0vBP8pHfpoy=w1600",
+   "https://lh3.googleusercontent.com/d/1lKoU9CK9vwgnQJBD5HZqLXwiPMR6JCHf=w1600",
+   "https://lh3.googleusercontent.com/d/17Mv1Ndx-CLVBdaM3mZHuqnhSjo_16mYa=w1600",
+   "https://lh3.googleusercontent.com/d/1wEYLoMSGmkDUrv6BLrq7X5j000uDVGQW=w1600"
+  ],
+  "date": "",
+  "title": "5 חדרים ברחוב לוי אשכול, קרית אונו"
  },
  {
   "id": "8xf451",
