@@ -117,6 +117,12 @@ nav a:hover{color:var(--fuchsia-light)}
 
 /* sections */
 section{padding:64px 0}
+section.sell{padding:48px 0 0}
+.sell-box{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--cream);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:18px;padding:28px 32px}
+.sell-box h2{margin-top:0}
+.sell-box .sub{margin:0}
+.sell-box .btn{flex:none;font-size:18px;padding:14px 32px}
+@media (max-width:720px){.sell-box{flex-direction:column;align-items:stretch;text-align:center;padding:24px 20px}.sell-box h2::after{margin-inline:auto}}
 section.alt{background:var(--black);color:var(--on-dark)}
 h2{font-size:clamp(24px,3.5vw,34px);margin:0 0 8px}
 h2::after{content:"";display:block;width:48px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--gold),var(--fuchsia));margin-top:10px}
@@ -227,6 +233,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     <div class="btns">
       <a class="btn btn-wa" href="https://wa.me/972558836333?text=%D7%94%D7%99%D7%99%20%D7%93%D7%A7%D7%9C%D7%94%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8">דברו איתי בוואטסאפ</a>
       <a class="btn btn-ghost" href="#properties">לנכסים</a>
+      <a class="btn btn-ghost" href="#sell">כמה שווה הדירה שלכם?</a>
     </div>
     <div class="areas">
       <span>פתח תקווה</span><span>גבעת שמואל</span><span>יהוד-מונוסון</span><span>קריית אונו</span><span>גני תקווה</span>
@@ -238,6 +245,16 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
     </figure>
   </div>
 </div>
+
+<section id="sell" class="sell" aria-labelledby="sell-title">
+  <div class="wrap"><div class="sell-box">
+    <div>
+      <h2 id="sell-title">רוצים לדעת כמה שווה הדירה שלכם?</h2>
+      <p class="sub">כתבו לי. אני מכירה את השכונות ואת העסקאות האחרונות, ואחזור אליכם עם הערכה אמיתית.</p>
+    </div>
+    <a class="btn btn-wa" href="https://wa.me/972558836333?text=%D7%94%D7%99%D7%99%20%D7%93%D7%A7%D7%9C%D7%94%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%93%D7%A2%D7%AA%20%D7%9B%D7%9E%D7%94%20%D7%A9%D7%95%D7%95%D7%94%20%D7%94%D7%93%D7%99%D7%A8%D7%94%20%D7%A9%D7%9C%D7%99">כתבו לי</a>
+  </div></div>
+</section>
 
 <section id="properties">
   <div class="wrap">
