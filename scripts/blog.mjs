@@ -55,6 +55,11 @@ const STYLE = `
 .posts h2 a{text-decoration:none}
 .posts h2 a:hover{color:var(--fuchsia-dark)}
 .posts p{margin:0;color:var(--muted);font-size:16px}
+.posts li.has-pic{display:flex;gap:18px;align-items:flex-start}
+.posts li.has-pic img{width:150px;height:110px;object-fit:cover;border-radius:10px;flex:none}
+@media (max-width:560px){.posts li.has-pic img{width:96px;height:80px}}
+.article .pic{margin:0 0 24px}
+.article .pic img{width:auto;max-width:100%;max-height:560px;border-radius:14px;border:1px solid var(--line)}
 .article{max-width:720px;padding:28px 0 40px}
 .article .crumbs{font-size:15px;margin:0 0 14px}
 .article .crumbs a{color:var(--fuchsia-dark)}
@@ -75,7 +80,7 @@ const STYLE = `
 .pager a{color:var(--fuchsia-dark);max-width:48%}
 `;
 
-function page({ title, desc, url, body, type = "website" }) {
+function page({ title, desc, url, body, type = "website", image }) {
   return `<!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
@@ -90,7 +95,7 @@ function page({ title, desc, url, body, type = "website" }) {
 <meta property="og:type" content="${type}">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="דו נדל&quot;ן Do nadlan">
-<meta property="og:image" content="${SITE}/img/og.jpg">
+<meta property="og:image" content="${image ? SITE + image.src : SITE + "/img/og.jpg"}">${image ? `\n<meta property="og:image:width" content="${image.w}">\n<meta property="og:image:height" content="${image.h}">` : ""}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#121012">
 <link rel="icon" type="image/png" sizes="32x32" href="/img/icon-32.png">
@@ -148,7 +153,7 @@ export async function buildBlog() {
 <h1>כתבות</h1>
 <p class="lead">סיפורים מהשטח, מחשבות וטיפים מהעבודה שלי בנדל"ן.</p>
 <ul class="posts">
-${newest.map(a => `<li><time datetime="${a.date}">${esc(dateLabel(a))}</time><h2><a href="/blog/${a.slug}/">${esc(a.title)}</a></h2><p>${esc(excerpt(a.body))}</p></li>`).join("\n")}
+${newest.map(a => `<li${a.image ? ' class="has-pic"' : ""}>${a.image ? `<img src="${a.image.src}" alt="" width="${a.image.w}" height="${a.image.h}" loading="lazy">` : ""}<div><time datetime="${a.date}">${esc(dateLabel(a))}</time><h2><a href="/blog/${a.slug}/">${esc(a.title)}</a></h2><p>${esc(excerpt(a.body))}</p></div></li>`).join("\n")}
 </ul>
 </main>`
   }));
@@ -158,16 +163,19 @@ ${newest.map(a => `<li><time datetime="${a.date}">${esc(dateLabel(a))}</time><h2
     const ld = { "@context": "https://schema.org", "@type": "BlogPosting", headline: a.title, datePublished: a.date,
       author: { "@type": "Person", name: "דקלה עוזר" }, publisher: { "@type": "Organization", name: "דו נדל\"ן", logo: { "@type": "ImageObject", url: `${SITE}/img/logo.png` } },
       mainEntityOfPage: blogUrl(a), inLanguage: "he" };
+    if (a.image) ld.image = SITE + a.image.src;
     await write(`blog/${a.slug}/index.html`, page({
       title: `${a.title} | דו נדל"ן`,
       desc: excerpt(a.body, 155),
       url: blogUrl(a),
       type: "article",
+      image: a.image,
       body: `<main class="wrap article" id="content" tabindex="-1">
 <p class="crumbs"><a href="/blog/">כל הכתבות</a></p>
 <article>
 <time datetime="${a.date}">${esc(dateLabel(a))}</time>
 <h1>${esc(a.title)}</h1>
+${a.image ? `<figure class="pic"><img src="${a.image.src}" alt="${esc(a.image.alt || "")}" width="${a.image.w}" height="${a.image.h}"></figure>` : ""}
 ${bodyHtml(a.body)}
 ${a.source ? `<p class="src">לכתבה המלאה: <a href="${esc(a.source)}" rel="noopener" target="_blank">${esc(new URL(a.source).hostname.replace(/^www\./, ""))}</a></p>` : ""}
 </article>
