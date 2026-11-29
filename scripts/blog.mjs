@@ -146,7 +146,7 @@ export async function buildBlog() {
     url: `${SITE}/blog/`,
     body: `<main class="wrap blog" id="content" tabindex="-1">
 <h1>כתבות</h1>
-<p class="lead">סיפורים מהשטח, מחשבות וטיפים מהעבודה שלי בנדל"ן. מהחדש לישן.</p>
+<p class="lead">סיפורים מהשטח, מחשבות וטיפים מהעבודה שלי בנדל"ן.</p>
 <ul class="posts">
 ${newest.map(a => `<li><time datetime="${a.date}">${esc(dateLabel(a))}</time><h2><a href="/blog/${a.slug}/">${esc(a.title)}</a></h2><p>${esc(excerpt(a.body))}</p></li>`).join("\n")}
 </ul>
