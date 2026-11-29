@@ -5,6 +5,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import crypto from "node:crypto";
+import { buildBlog } from "./blog.mjs";
 
 const SHEET = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSoWGeFXmnMHRdnt4sISqdjkbRIPvYDV0vaq-Df3z4oAhW30ox0u8e-dgt0jwFmfBAa1laWnlmTWb7R/pub?single=true&output=csv&gid=";
 const GID_PROPS = "1893179336";
@@ -275,7 +276,8 @@ async function main() {
     if (l.oldId !== l.id) await writeIfChanged(`n/${l.oldId}/index.html`, page); // canonical points to the new link
   }
 
-  const urls = [`${SITE}/`, ...list.map(pageUrl), `${SITE}/accessibility/`, `${SITE}/privacy/`];
+  const blogUrls = await buildBlog();
+  const urls = [`${SITE}/`, ...list.map(pageUrl), `${SITE}/blog/`, ...blogUrls, `${SITE}/accessibility/`, `${SITE}/privacy/`];
   await writeIfChanged("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${u}</loc></url>`).join("\n")}\n</urlset>\n`);
   console.log(`done: ${list.length} listings, ${reviews.length} reviews`);
 }

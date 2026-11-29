@@ -83,8 +83,8 @@ nav a:hover{color:var(--fuchsia-light)}
   .bar{height:58px}
   .brand img{height:38px}
   .wa-top{display:none}
-  nav{gap:4px;font-size:14px}
-  nav a{padding:6px 9px}
+  nav{gap:2px;font-size:14px}
+  nav a{padding:6px 6px;white-space:nowrap}
 }
 
 /* hero */
@@ -156,6 +156,14 @@ section.alt .sub{color:var(--on-dark-muted)}
 .empty,.loading{color:var(--muted)}
 
 /* testimonials */
+.blog-home{background:#fff;border-top:1px solid var(--line)}
+.posts-home{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-bottom:22px}
+.posts-home a.post{display:block;text-decoration:none;background:var(--cream);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:14px;padding:18px 20px}
+.posts-home a.post:hover b{color:var(--fuchsia-dark)}
+.posts-home time{display:block;font-size:14px;color:var(--gold-dark);margin-bottom:4px}
+.posts-home b{display:block;font-size:18px;line-height:1.4;margin-bottom:6px}
+.posts-home p{margin:0;color:var(--muted);font-size:15px}
+.all-posts{color:var(--fuchsia-dark);font-weight:500}
 .quotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
 blockquote{margin:0;background:var(--black-2);border:1px solid #3A3237;border-radius:16px;padding:22px 22px 18px;position:relative;color:var(--on-dark)}
 blockquote::before{content:"”";position:absolute;top:-6px;right:16px;font-size:64px;color:var(--fuchsia-light);line-height:1}
@@ -188,6 +196,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 
 .float-wa{position:fixed;bottom:18px;left:18px;z-index:20;background:var(--fuchsia);color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(212,20,122,.45);text-decoration:none;border:2px solid var(--gold)}
 .float-wa svg{width:28px;height:28px;fill:#fff}
+@media (max-width:400px){nav{font-size:13px}nav a{padding:6px 4px}}
 </style>
 <script src="/js/pixel.js" async></script>
 </head>
@@ -201,6 +210,7 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
       <a href="#properties">נכסים</a>
       <a href="#reviews">המלצות</a>
       <a href="#about">עליי</a>
+      <a href="/blog/">כתבות</a>
       <a href="#contact">יצירת קשר</a>
     </nav>
     <a class="wa-top" href="https://wa.me/972558836333">וואטסאפ</a>
@@ -261,6 +271,15 @@ footer.site .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
       <p>אני מאמינה שבית הוא הרבה מעבר למספר חדרים ומספר על הנייר. יש בו אור, עיצוב, צמחייה, אווירה וסיפור, ואת כל אלה חשוב לי לדעת לראות ולהציג נכון.</p>
       <p class="motto">ובעיקר, אני מאמינה שהבסיס לעסקת נדל״ן טובה הוא הקשבה, אמינות והבנה אמיתית של מה שחשוב לכם.</p>
     </div>
+  </div>
+</section>
+
+<section id="blog" class="blog-home">
+  <div class="wrap">
+    <h2>כתבות</h2>
+    <p class="sub">סיפורים מהשטח, מחשבות וטיפים מהעבודה שלי.</p>
+    <div class="posts-home" id="posts"></div>
+    <a class="all-posts" href="/blog/">לכל הכתבות</a>
   </div>
 </section>
 
@@ -365,6 +384,14 @@ function renderReviews(rows){
 DN.loadListings().then(rows=>{PROPS=rows;renderProps("all");})
   .catch(()=>{document.getElementById("grid").innerHTML=`<p class="empty">לא הצלחנו לטעון את הנכסים כרגע. <a href="https://wa.me/${WA}">כתבו לי בוואטסאפ</a> ואשלח לכם את הרשימה.</p>`;});
 DN.loadReviews().then(renderReviews).catch(()=>{document.getElementById("reviews").style.display="none";});
+fetch("/data/articles.json").then(r=>r.json()).then(list=>{
+  const M=["ינואר","פברואר","מרץ","אפריל","מאי","יוני","יולי","אוגוסט","ספטמבר","אוקטובר","נובמבר","דצמבר"];
+  const lbl=a=>{if(a.dateLabel)return a.dateLabel;const[y,m,d]=a.date.split("-").map(Number);return `${d} ב${M[m-1]} ${y}`;};
+  const ex=t=>{t=t.replace(/\s+/g," ").replace(/•/g,"").trim();return t.length>120?t.slice(0,t.lastIndexOf(" ",120))+"…":t;};
+  const top=list.sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);
+  if(!top.length){document.getElementById("blog").style.display="none";return;}
+  document.getElementById("posts").innerHTML=top.map(a=>`<a class="post" href="/blog/${esc(a.slug)}/"><time datetime="${esc(a.date)}">${esc(lbl(a))}</time><b>${esc(a.title)}</b><p>${esc(ex(a.body))}</p></a>`).join("");
+}).catch(()=>{document.getElementById("blog").style.display="none";});
 </script>
 </body>
 </html>
