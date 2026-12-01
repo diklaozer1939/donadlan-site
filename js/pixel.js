@@ -1,3 +1,16 @@
+/* Google Analytics 4 - דו נדל"ן (G-PHJFDFG6Y0, חשבון do.nadlan1106) */
+(function () {
+  var id = 'G-PHJFDFG6Y0';
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', id);
+})();
+
 /* Meta Pixel - דו נדל"ן (מזהה 759915976833869) */
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
@@ -30,5 +43,6 @@ fbq('track', 'PageView');
     if (m) data.content_ids = [m[1]];
     fbq('track', 'Lead', data);
     fbq('track', 'Contact', data);
+    if (window.gtag) gtag('event', 'generate_lead', { method: method, item_id: m ? m[1] : 'home' });
   }, true);
 })();
