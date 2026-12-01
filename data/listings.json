@@ -1,5 +1,35 @@
 [
  {
+  "id": "asbg74",
+  "oldId": "3160ca",
+  "kind": "rent",
+  "status": "להשכרה",
+  "city": "יהוד",
+  "hood": "גדות",
+  "street": "שדרות האומנים 1",
+  "rooms": "3",
+  "floor": "4",
+  "sqm": "80",
+  "features": [
+   "מרפסת",
+   "ממ\"ד",
+   "מחסן",
+   "מעלית",
+   "חניה"
+  ],
+  "desc": "דירת 3 חדרים חדשה, ראשונים בדירה, בשכונת גדות ביהוד. 80 מ\"ר בקומה 4, בבניין עם 3 מעליות. מרפסת, ממ\"ד וחניה. שירותים ומקלחת כפולים. ומחסן צמוד לדירה, ממש ליד הדלת.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1B-cnI57BRw0oHw8QI-J2DUM1QTRxAK-z=w1600",
+   "https://lh3.googleusercontent.com/d/1pLLphoidPeIeX_rGM_LFtxT9ZReQnB_n=w1600",
+   "https://lh3.googleusercontent.com/d/1uO250Aj5NKrLJFB3K0EbEGmuWLwLqG4u=w1600",
+   "https://lh3.googleusercontent.com/d/195x5eF5neoG8R3RIFYnnlNRml-zGgOYs=w1600",
+   "https://lh3.googleusercontent.com/d/1xqvCEf2LWtC06U0q0DFQn-98bw-pOVAe=w1600",
+   "https://lh3.googleusercontent.com/d/1ywUGbo987c4U3O3WdJOycwwER-SR6hv6=w1600"
+  ],
+  "date": "01.12.2026",
+  "title": "3 חדרים ברחוב שדרות האומנים 1, יהוד"
+ },
+ {
   "id": "12eowt",
   "oldId": "57684b",
   "kind": "sale",
