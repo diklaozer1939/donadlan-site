@@ -235,34 +235,6 @@
   "title": "רחוב שבי ציון, רמת השרון"
  },
  {
-  "id": "qatf1r",
-  "oldId": "6399a6",
-  "kind": "rent",
-  "status": "להשכרה",
-  "city": "פתח תקווה",
-  "hood": "המרכז השקט / מרכז העיר",
-  "street": "חפץ חיים",
-  "rooms": "4",
-  "floor": "7",
-  "sqm": "90",
-  "features": [
-   "מרפסת",
-   "ממ\"ד",
-   "מעלית",
-   "חניה"
-  ],
-  "desc": "דירה חדשה מקבלן בקומה גבוהה, שטופת שמש, עם מרפסת לנוף פתוח. קרוב לגנים, בתי ספר ופארקים.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1A2_9ovz-0bRK-EXuObWbVSOSZ-mmnCv0=w1600",
-   "https://lh3.googleusercontent.com/d/1WZzs5ja_BEh3sT8QG9KM8aoUXJe0enqY=w1600",
-   "https://lh3.googleusercontent.com/d/1WBXMVkFZ1oIP7soUalouEzYbSEhwcI_Q=w1600",
-   "https://lh3.googleusercontent.com/d/1w9Sr2gwiAVifsOuP0EEMDyc1iqiGwkQW=w1600",
-   "https://lh3.googleusercontent.com/d/18Dypp8SqxyhirjwtYAmsm22yZeaH1Z8O=w1600"
-  ],
-  "date": "",
-  "title": "4 חדרים ברחוב חפץ חיים, פתח תקווה"
- },
- {
   "id": "qp9gek",
   "oldId": "db5049",
   "kind": "sale",
