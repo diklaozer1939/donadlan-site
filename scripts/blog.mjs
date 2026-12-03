@@ -20,18 +20,21 @@ export function dateLabel(a) {
 }
 const blogUrl = a => `${SITE}/blog/${a.slug}/`;
 
+// Inline link in a body line: [text](https://...)
+const inline = t => esc(t).replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, a, u) => `<a href="${u}">${a}</a>`);
+
 // Blank line = new paragraph; a single line break stays a line break, which keeps the short-line rhythm of the posts.
 function bodyHtml(body) {
   return body.split(/\n\s*\n/).map(block => {
     const lines = block.split("\n").map(l => l.trim()).filter(Boolean);
-    if (lines.every(l => l.startsWith("•"))) return `<ul>${lines.map(l => `<li>${esc(l.replace(/^•\s*/, ""))}</li>`).join("")}</ul>`;
+    if (lines.every(l => l.startsWith("•"))) return `<ul>${lines.map(l => `<li>${inline(l.replace(/^•\s*/, ""))}</li>`).join("")}</ul>`;
     const out = []; let list = [];
     // a short first line with no closing punctuation, followed by more lines, is a sub-heading
     if (lines.length > 1 && lines[0].length <= 45 && !/[.!?…:,"]$/.test(lines[0]) && !lines[0].startsWith("•")) out.push(`<h2>${esc(lines.shift())}</h2>`);
-    const flush = () => { if (list.length) { out.push(`<ul>${list.map(l => `<li>${esc(l)}</li>`).join("")}</ul>`); list = []; } };
+    const flush = () => { if (list.length) { out.push(`<ul>${list.map(l => `<li>${inline(l)}</li>`).join("")}</ul>`); list = []; } };
     for (const l of lines) {
       if (l.startsWith("•")) list.push(l.replace(/^•\s*/, ""));
-      else { flush(); out.push(`<p>${esc(l)}</p>`); }
+      else { flush(); out.push(`<p>${inline(l)}</p>`); }
     }
     flush();
     return `<div class="para">${out.join("")}</div>`;
@@ -39,7 +42,7 @@ function bodyHtml(body) {
 }
 
 function excerpt(body, n = 150) {
-  const t = body.replace(/\s+/g, " ").replace(/•/g, "").trim();
+  const t = body.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\s+/g, " ").replace(/•/g, "").trim();
   if (t.length <= n) return t;
   const cut = t.slice(0, n);
   return cut.slice(0, cut.lastIndexOf(" ")) + "…";
@@ -70,6 +73,7 @@ const STYLE = `
 .article .para p{margin:0 0 4px;font-size:18px}
 .article ul{margin:4px 0 14px;padding-inline-start:22px}
 .article li{font-size:18px;margin-bottom:4px}
+.article .para a{color:var(--fuchsia-dark);font-weight:500}
 .article .src{font-size:15px;color:var(--muted)}
 .article .src a{color:var(--fuchsia-dark)}
 .sign{margin:30px 0 0;padding:18px 20px;background:#fff;border:1px solid var(--line);border-radius:14px}
@@ -125,7 +129,7 @@ ${body}
 const SIGN = `<div class="sign">
   <b>דקלה עוזר | Do Nadlan</b>
   <p>נכסים שמספרים סיפור</p>
-  <p>מתווכת נדל"ן מוסמכת, רישיון 30675094</p>
+  <p>רישיון תיווך: 30675094</p>
   <div class="cta"><a class="btn wa" href="https://wa.me/972558836333">לשיחה בוואטסאפ</a> <a class="btn ghost" href="tel:+972558836333">055-8836333</a></div>
 </div>`;
 
