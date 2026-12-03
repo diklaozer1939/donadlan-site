@@ -43,6 +43,9 @@ async function sheet(gid) {
 const KEEP_LINK = { "ראש העין|דרך הציונות 5|2-3|4.5": "12eowt" };
 // The QUERY in site_properties drops text floors such as "2-3" (the column is numeric), so they are filled in here
 // until the formula is changed to keep text: street|rooms -> floor (same map in js/live.js)
+// Page links that once existed (or were shared) and later changed: old id -> current id.
+// The old address keeps working and shows the same page, with canonical pointing to the current link.
+const ALIAS_LINKS = { "jg2n20": "12eowt", "1k22is": "fvalx3" };
 const FLOOR_FIX = { "דרך הציונות 5|4.5": "2-3" };
 function linkId(key) {
   if (KEEP_LINK[key]) return KEEP_LINK[key];
@@ -264,6 +267,7 @@ async function main() {
 
   // property pages: rewrite all, remove pages of listings that were deleted from the sheet
   const ids = new Set(list.flatMap(l => [l.id, l.oldId]));
+  for (const [from, to] of Object.entries(ALIAS_LINKS)) if (list.some(l => l.id === to)) ids.add(from);
   try {
     for (const d of await fs.readdir(path.join(ROOT, "n"))) {
       if (!ids.has(d)) { await fs.rm(path.join(ROOT, "n", d), { recursive: true, force: true }); console.log("  removed n/" + d); }
@@ -274,6 +278,7 @@ async function main() {
     const page = propertyPage(l, others);
     await writeIfChanged(`n/${l.id}/index.html`, page);
     if (l.oldId !== l.id) await writeIfChanged(`n/${l.oldId}/index.html`, page); // canonical points to the new link
+    for (const [from, to] of Object.entries(ALIAS_LINKS)) if (to === l.id) await writeIfChanged(`n/${from}/index.html`, page);
   }
 
   const blogUrls = await buildBlog();
