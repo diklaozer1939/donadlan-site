@@ -91,37 +91,6 @@
   "title": "3 חדרים ברחוב ים המלח, גני תקווה"
  },
  {
-  "id": "8xf2gk",
-  "oldId": "1617c9",
-  "kind": "rent",
-  "status": "להשכרה",
-  "city": "קרית אונו",
-  "hood": "קראון",
-  "street": "לוי אשכול",
-  "rooms": "5",
-  "floor": "10",
-  "sqm": "120",
-  "features": [
-   "מרפסת",
-   "ממ\"ד",
-   "מחסן",
-   "מעלית",
-   "2 חניות"
-  ],
-  "desc": "5 חדרים בפרויקט עלמא, פונה מערבה לשקיעות ובריזה. מרפסת שמש של 15 מ\"ר, 2 חניות ומחסן.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1Rqj9dtIUSuBQChPyq_Jv12k9kWGN0zOj=w1600",
-   "https://lh3.googleusercontent.com/d/1CKhIofDiHwiyk1itBZkYTcL1iTYC8Yg3=w1600",
-   "https://lh3.googleusercontent.com/d/1S_5xC7O8iT8oY6CxEypV6T3uHhqEu-7U=w1600",
-   "https://lh3.googleusercontent.com/d/1DhzBon8aF-An67hxGamDDYN9XoyA0kIe=w1600",
-   "https://lh3.googleusercontent.com/d/1Rq3ZSfyxTLr-OsxyaMLh8V9Hjgrer65A=w1600",
-   "https://lh3.googleusercontent.com/d/1BDTa2CtRADFNzA9HN1kD75Kgzg2K35Vm=w1600",
-   "https://lh3.googleusercontent.com/d/1U0xzaK1zeJ8jGgbibmJLQG-0-h3NjmaB=w1600"
-  ],
-  "date": "",
-  "title": "5 חדרים ברחוב לוי אשכול, קרית אונו"
- },
- {
   "id": "8xf6ns",
   "oldId": "3074d6",
   "kind": "rent",
