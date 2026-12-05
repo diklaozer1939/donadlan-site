@@ -30,38 +30,6 @@
   "title": "3 חדרים ברחוב שדרות האומנים 1, יהוד"
  },
  {
-  "id": "12eowt",
-  "oldId": "57684b",
-  "kind": "sale",
-  "status": "למכירה",
-  "city": "ראש העין",
-  "hood": "גבעת הסלעים",
-  "street": "דרך הציונות 5",
-  "rooms": "4.5",
-  "floor": "2-3",
-  "sqm": "150",
-  "features": [
-   "מרפסת",
-   "חניה"
-  ],
-  "desc": "בשכונת גבעת הסלעים הוותיקה בראש העין, למכירה דירת דופלקס עם נוף פתוח וגג מטורף.  מעולה למשקיעים",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1A2q1iK1_UmLQP4QWd7LqN4EkjGmeyB3F=w1600",
-   "https://lh3.googleusercontent.com/d/1fI2zx5NgsfKvujxfmCjTBQ1lEmNacY_M=w1600",
-   "https://lh3.googleusercontent.com/d/1x33VDSxBJMIxXKmbW9NWMzCXy2joxeT3=w1600",
-   "https://lh3.googleusercontent.com/d/1tcio3KQpsiWVrkFFkSamJLB-Pilq9pV3=w1600",
-   "https://lh3.googleusercontent.com/d/1EIYQRwKbpIWVDjnZdtZ1TFb73UdIXJsa=w1600",
-   "https://lh3.googleusercontent.com/d/1jYsWRpXhUUzBt6CGnNJxoGsGOoGTKgX1=w1600",
-   "https://lh3.googleusercontent.com/d/1cPMSlR9MVHRNX4m0GhPb-SEw2G0dJ5wl=w1600",
-   "https://lh3.googleusercontent.com/d/1V6mTlxYREit86fuWGHQpM02QESvxq0TW=w1600",
-   "https://lh3.googleusercontent.com/d/1243v5SbQoF1HkNlZbdUOHWkqJFJ3vFYK=w1600",
-   "https://lh3.googleusercontent.com/d/1vWkCLTjS3RzUzJSGsMfqvw_INjCprrL4=w1600",
-   "https://lh3.googleusercontent.com/d/1Xx-PHaIVzTDlxxRTERvt76Yq17t1glWd=w1600"
-  ],
-  "date": "24.11.2026",
-  "title": "4.5 חדרים ברחוב דרך הציונות 5, ראש העין"
- },
- {
   "id": "4h2rv4",
   "oldId": "8df65e",
   "kind": "rent",
@@ -290,6 +258,38 @@
   ],
   "date": "",
   "title": "5 חדרים ברחוב לוי אשכול, קרית אונו"
+ },
+ {
+  "id": "12eowt",
+  "oldId": "57684b",
+  "kind": "sale",
+  "status": "למכירה",
+  "city": "ראש העין",
+  "hood": "גבעת הסלעים",
+  "street": "דרך הציונות 5",
+  "rooms": "4.5",
+  "floor": "2-3",
+  "sqm": "150",
+  "features": [
+   "מרפסת",
+   "חניה"
+  ],
+  "desc": "בשכונת גבעת הסלעים הוותיקה בראש העין, למכירה דירת דופלקס עם נוף פתוח וגג מטורף.  מעולה למשקיעים",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1A2q1iK1_UmLQP4QWd7LqN4EkjGmeyB3F=w1600",
+   "https://lh3.googleusercontent.com/d/1fI2zx5NgsfKvujxfmCjTBQ1lEmNacY_M=w1600",
+   "https://lh3.googleusercontent.com/d/1x33VDSxBJMIxXKmbW9NWMzCXy2joxeT3=w1600",
+   "https://lh3.googleusercontent.com/d/1tcio3KQpsiWVrkFFkSamJLB-Pilq9pV3=w1600",
+   "https://lh3.googleusercontent.com/d/1EIYQRwKbpIWVDjnZdtZ1TFb73UdIXJsa=w1600",
+   "https://lh3.googleusercontent.com/d/1jYsWRpXhUUzBt6CGnNJxoGsGOoGTKgX1=w1600",
+   "https://lh3.googleusercontent.com/d/1cPMSlR9MVHRNX4m0GhPb-SEw2G0dJ5wl=w1600",
+   "https://lh3.googleusercontent.com/d/1V6mTlxYREit86fuWGHQpM02QESvxq0TW=w1600",
+   "https://lh3.googleusercontent.com/d/1243v5SbQoF1HkNlZbdUOHWkqJFJ3vFYK=w1600",
+   "https://lh3.googleusercontent.com/d/1vWkCLTjS3RzUzJSGsMfqvw_INjCprrL4=w1600",
+   "https://lh3.googleusercontent.com/d/1Xx-PHaIVzTDlxxRTERvt76Yq17t1glWd=w1600"
+  ],
+  "date": "24.11.2026",
+  "title": "4.5 חדרים ברחוב דרך הציונות 5, ראש העין"
  },
  {
   "id": "8xf451",
