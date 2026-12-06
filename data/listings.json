@@ -32,34 +32,6 @@
   "title": "4.5 חדרים ברחוב דרך הציונות 5, ראש העין"
  },
  {
-  "id": "lztml6",
-  "oldId": "5ee59b",
-  "kind": "sale",
-  "status": "למכירה",
-  "city": "אור יהודה",
-  "hood": "רמת פנקס",
-  "street": "בן איש חי",
-  "rooms": "",
-  "floor": "",
-  "sqm": "490",
-  "features": [
-   "חניה"
-  ],
-  "desc": "מגרש נדיר עם בית ישן ברמת פנקס, בשכונה שקטה. כ-490 מ\"ר, אפשר לבנות 2 יחידות עם מרתף.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1b7F_R9Zoo1h8DYMoyKz56qdujZu8faAg=w1600",
-   "https://lh3.googleusercontent.com/d/1W0O3CiBmAHkRfpkmhy7_ScVWyiRQ2CQf=w1600",
-   "https://lh3.googleusercontent.com/d/1Snlbt8AN0h1IhgrarzVefVPLDukC4CUu=w1600",
-   "https://lh3.googleusercontent.com/d/1rOL4pvmMMHIEZlX45sibKMz6m04xfJx9=w1600",
-   "https://lh3.googleusercontent.com/d/1hpgIaoapJo3KijVNxbocJgkFZc9GgAkk=w1600",
-   "https://lh3.googleusercontent.com/d/1N930iO31SCpGVyS6J7DO3T-3_dG34Ac4=w1600",
-   "https://lh3.googleusercontent.com/d/1fsXMRDYiwO-Z9-Q9vp6Wi5LgTItLUQL2=w1600",
-   "https://lh3.googleusercontent.com/d/1B5YotV31v_ZVcFQybvkMw3aC1LzB8082=w1600"
-  ],
-  "date": "",
-  "title": "רחוב בן איש חי, אור יהודה"
- },
- {
   "id": "n2tjpg",
   "oldId": "772e15",
   "kind": "sale",
@@ -234,32 +206,32 @@
   "title": "4 חדרים ברחוב לוי אשכול, קרית אונו"
  },
  {
-  "id": "fvalx3",
-  "oldId": "6bb3de",
-  "kind": "rent",
-  "status": "להשכרה",
-  "city": "פתח תקווה",
-  "hood": "קרית חזני",
-  "street": "צ'לנוב",
-  "rooms": "4",
-  "floor": "2",
-  "sqm": "90",
+  "id": "lztml6",
+  "oldId": "5ee59b",
+  "kind": "sale",
+  "status": "למכירה",
+  "city": "אור יהודה",
+  "hood": "רמת פנקס",
+  "street": "בן איש חי",
+  "rooms": "",
+  "floor": "",
+  "sqm": "490",
   "features": [
-   "מרפסת",
-   "ממ\"ד",
-   "מעלית"
+   "חניה"
   ],
-  "desc": "דירת 4 חדרים מרווחת עם ממ\"ד ומרפסת שמש ארוכה ומפנקת. מטבח גדול עם פינת אוכל וחדר שינה מואר עם שני חלונות. לטווח ארוך.",
+  "desc": "מגרש נדיר עם בית ישן ברמת פנקס, בשכונה שקטה. כ-490 מ\"ר, אפשר לבנות 2 יחידות עם מרתף.",
   "photos": [
-   "https://lh3.googleusercontent.com/d/1L9oIvbGCleND0F1hlmy7OxoMjKmknRDT=w1600",
-   "https://lh3.googleusercontent.com/d/1OP4-okvflKQwM9CCND4iAc1agUKhWLP-=w1600",
-   "https://lh3.googleusercontent.com/d/13O3sGyw3prmnntVkbUpwr3c6NXR4Fi_a=w1600",
-   "https://lh3.googleusercontent.com/d/18YU9hrZMGfwul1PJyKMXJcgVQBEksFgX=w1600",
-   "https://lh3.googleusercontent.com/d/1o06GqCmCE2f7AEIMaXytlT8ku5V74W5Q=w1600",
-   "https://lh3.googleusercontent.com/d/1aKyZRbM_GhmBaJE039xcNxepX68NKNiN=w1600"
+   "https://lh3.googleusercontent.com/d/1b7F_R9Zoo1h8DYMoyKz56qdujZu8faAg=w1600",
+   "https://lh3.googleusercontent.com/d/1W0O3CiBmAHkRfpkmhy7_ScVWyiRQ2CQf=w1600",
+   "https://lh3.googleusercontent.com/d/1Snlbt8AN0h1IhgrarzVefVPLDukC4CUu=w1600",
+   "https://lh3.googleusercontent.com/d/1rOL4pvmMMHIEZlX45sibKMz6m04xfJx9=w1600",
+   "https://lh3.googleusercontent.com/d/1hpgIaoapJo3KijVNxbocJgkFZc9GgAkk=w1600",
+   "https://lh3.googleusercontent.com/d/1N930iO31SCpGVyS6J7DO3T-3_dG34Ac4=w1600",
+   "https://lh3.googleusercontent.com/d/1fsXMRDYiwO-Z9-Q9vp6Wi5LgTItLUQL2=w1600",
+   "https://lh3.googleusercontent.com/d/1B5YotV31v_ZVcFQybvkMw3aC1LzB8082=w1600"
   ],
-  "date": "22.11.2026",
-  "title": "4 חדרים ברחוב צ'לנוב, פתח תקווה"
+  "date": "",
+  "title": "רחוב בן איש חי, אור יהודה"
  },
  {
   "id": "8xf451",
