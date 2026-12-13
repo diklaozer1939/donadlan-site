@@ -1,35 +1,63 @@
 [
  {
-  "id": "12eowt",
-  "oldId": "57684b",
+  "id": "asbjk6",
+  "oldId": "6c99bd",
   "kind": "sale",
   "status": "למכירה",
-  "city": "ראש העין",
-  "hood": "גבעת הסלעים",
-  "street": "דרך הציונות 5",
-  "rooms": "4.5",
-  "floor": "2-3",
-  "sqm": "150",
+  "city": "יהוד",
+  "hood": "גדות",
+  "street": "שדרות האומנים 1",
+  "rooms": "5",
+  "floor": "8",
+  "sqm": "111",
   "features": [
    "מרפסת",
+   "ממ\"ד",
+   "מחסן",
+   "מעלית",
    "חניה"
   ],
-  "desc": "בשכונת גבעת הסלעים הוותיקה בראש העין, למכירה דירת דופלקס עם נוף פתוח וגג מטורף.  מעולה למשקיעים",
+  "desc": "דירת 5 חדרים חדשה, שאף אחד עוד לא גר בה, בפרויקט של גינדי בשכונת גדות ביהוד מונוסון. 111 מ\"ר בקומה 8 מתוך 11. מרפסת גדולה במיוחד, ממ\"ד ומיזוג אוויר. לדירה צמודות חניה פרטית ומחסן באותה קומה, ובבניין יש 3 מעליות. הפרויקט ליד סביון וקריית אונו, והרכבת הקלה קרובה. דירה מרווחת למשפחה שרוצה לגור במקום מרכזי.",
   "photos": [
-   "https://lh3.googleusercontent.com/d/1A2q1iK1_UmLQP4QWd7LqN4EkjGmeyB3F=w1600",
-   "https://lh3.googleusercontent.com/d/1fI2zx5NgsfKvujxfmCjTBQ1lEmNacY_M=w1600",
-   "https://lh3.googleusercontent.com/d/1x33VDSxBJMIxXKmbW9NWMzCXy2joxeT3=w1600",
-   "https://lh3.googleusercontent.com/d/1tcio3KQpsiWVrkFFkSamJLB-Pilq9pV3=w1600",
-   "https://lh3.googleusercontent.com/d/1EIYQRwKbpIWVDjnZdtZ1TFb73UdIXJsa=w1600",
-   "https://lh3.googleusercontent.com/d/1jYsWRpXhUUzBt6CGnNJxoGsGOoGTKgX1=w1600",
-   "https://lh3.googleusercontent.com/d/1cPMSlR9MVHRNX4m0GhPb-SEw2G0dJ5wl=w1600",
-   "https://lh3.googleusercontent.com/d/1V6mTlxYREit86fuWGHQpM02QESvxq0TW=w1600",
-   "https://lh3.googleusercontent.com/d/1243v5SbQoF1HkNlZbdUOHWkqJFJ3vFYK=w1600",
-   "https://lh3.googleusercontent.com/d/1vWkCLTjS3RzUzJSGsMfqvw_INjCprrL4=w1600",
-   "https://lh3.googleusercontent.com/d/1Xx-PHaIVzTDlxxRTERvt76Yq17t1glWd=w1600"
+   "https://lh3.googleusercontent.com/d/1T3GhK3WeJGm8R6LBxhQXJsYCFx93F6JO=w1600",
+   "https://lh3.googleusercontent.com/d/1RM4AuRzfcmD9X11qX8vVb_T3uHh8ScGC=w1600",
+   "https://lh3.googleusercontent.com/d/1GHFmb3aT3bT6F4DfI9HcjGRwRBRm1MWh=w1600",
+   "https://lh3.googleusercontent.com/d/1H9agzPBokiSwVA-UJUyCCDNNh1YJTFe0=w1600",
+   "https://lh3.googleusercontent.com/d/1iSlgk0Cy_Xs6Hek4hbqReqsahTpN_NtG=w1600",
+   "https://lh3.googleusercontent.com/d/1ycvh9mz452ij_UhZ-1xsy7WkzHzcsoSp=w1600",
+   "https://lh3.googleusercontent.com/d/1vLKpWEB53hPA07peA6tjman_M9-UVunc=w1600",
+   "https://lh3.googleusercontent.com/d/1XneDwrauSFk_DgjLFJheZPQQKRqgkVYV=w1600",
+   "https://lh3.googleusercontent.com/d/1xLvnWGqOJVTjxZurz7UkXOnuQrkp16aW=w1600",
+   "https://lh3.googleusercontent.com/d/1KjxT5Lh7a25tlbIk3Q8KiNu1PQSLlfYt=w1600",
+   "https://lh3.googleusercontent.com/d/1Mh7yvHL5j4gOSTztquNnCF0w-BuiN1Mn=w1600"
   ],
-  "date": "24.11.2026",
-  "title": "4.5 חדרים ברחוב דרך הציונות 5, ראש העין"
+  "date": "13.12.2026",
+  "title": "5 חדרים ברחוב שדרות האומנים 1, יהוד"
+ },
+ {
+  "id": "n2tjpg",
+  "oldId": "772e15",
+  "kind": "sale",
+  "status": "למכירה",
+  "city": "רמת השרון",
+  "hood": "מורשה",
+  "street": "שבי ציון",
+  "rooms": "",
+  "floor": "",
+  "sqm": "340",
+  "features": [
+   "חניה"
+  ],
+  "desc": "מגרש אחורי של כ-340 מ\"ר מתוך דו-משפחתי, פונה לנוף פתוח. אפשר לבנות מרתף ועוד 2 קומות.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1cnxHn8ZBGoxyRnP5yxxwwqLSLTcKbviJ=w1600",
+   "https://lh3.googleusercontent.com/d/1m8_2iguXeHrsDMQtg2uCE3Ur0y1n1tDv=w1600",
+   "https://lh3.googleusercontent.com/d/11SM4hZNDkc06nSEbTF7JJiH8Y6VvARgc=w1600",
+   "https://lh3.googleusercontent.com/d/1-Jy0diO1zQVp67YH35DXq0Uuv6cjY5og=w1600",
+   "https://lh3.googleusercontent.com/d/18_of9ytjA15DxYO3h_w1Swejpj6giZ-b=w1600"
+  ],
+  "date": "",
+  "title": "רחוב שבי ציון, רמת השרון"
  },
  {
   "id": "qp9gek",
@@ -120,6 +148,38 @@
   "title": "5 חדרים ברחוב לוי אשכול, קרית אונו"
  },
  {
+  "id": "12eowt",
+  "oldId": "57684b",
+  "kind": "sale",
+  "status": "למכירה",
+  "city": "ראש העין",
+  "hood": "גבעת הסלעים",
+  "street": "דרך הציונות 5",
+  "rooms": "4.5",
+  "floor": "2-3",
+  "sqm": "150",
+  "features": [
+   "מרפסת",
+   "חניה"
+  ],
+  "desc": "בשכונת גבעת הסלעים הוותיקה בראש העין, למכירה דירת דופלקס עם נוף פתוח וגג מטורף.  מעולה למשקיעים",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1A2q1iK1_UmLQP4QWd7LqN4EkjGmeyB3F=w1600",
+   "https://lh3.googleusercontent.com/d/1fI2zx5NgsfKvujxfmCjTBQ1lEmNacY_M=w1600",
+   "https://lh3.googleusercontent.com/d/1x33VDSxBJMIxXKmbW9NWMzCXy2joxeT3=w1600",
+   "https://lh3.googleusercontent.com/d/1tcio3KQpsiWVrkFFkSamJLB-Pilq9pV3=w1600",
+   "https://lh3.googleusercontent.com/d/1EIYQRwKbpIWVDjnZdtZ1TFb73UdIXJsa=w1600",
+   "https://lh3.googleusercontent.com/d/1jYsWRpXhUUzBt6CGnNJxoGsGOoGTKgX1=w1600",
+   "https://lh3.googleusercontent.com/d/1cPMSlR9MVHRNX4m0GhPb-SEw2G0dJ5wl=w1600",
+   "https://lh3.googleusercontent.com/d/1V6mTlxYREit86fuWGHQpM02QESvxq0TW=w1600",
+   "https://lh3.googleusercontent.com/d/1243v5SbQoF1HkNlZbdUOHWkqJFJ3vFYK=w1600",
+   "https://lh3.googleusercontent.com/d/1vWkCLTjS3RzUzJSGsMfqvw_INjCprrL4=w1600",
+   "https://lh3.googleusercontent.com/d/1Xx-PHaIVzTDlxxRTERvt76Yq17t1glWd=w1600"
+  ],
+  "date": "24.11.2026",
+  "title": "4.5 חדרים ברחוב דרך הציונות 5, ראש העין"
+ },
+ {
   "id": "4h2rv4",
   "oldId": "8df65e",
   "kind": "rent",
@@ -207,31 +267,6 @@
   ],
   "date": "",
   "title": "רחוב בן איש חי, אור יהודה"
- },
- {
-  "id": "n2tjpg",
-  "oldId": "772e15",
-  "kind": "sale",
-  "status": "למכירה",
-  "city": "רמת השרון",
-  "hood": "מורשה",
-  "street": "שבי ציון",
-  "rooms": "",
-  "floor": "",
-  "sqm": "340",
-  "features": [
-   "חניה"
-  ],
-  "desc": "מגרש אחורי של כ-340 מ\"ר מתוך דו-משפחתי, פונה לנוף פתוח. אפשר לבנות מרתף ועוד 2 קומות.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1cnxHn8ZBGoxyRnP5yxxwwqLSLTcKbviJ=w1600",
-   "https://lh3.googleusercontent.com/d/1m8_2iguXeHrsDMQtg2uCE3Ur0y1n1tDv=w1600",
-   "https://lh3.googleusercontent.com/d/11SM4hZNDkc06nSEbTF7JJiH8Y6VvARgc=w1600",
-   "https://lh3.googleusercontent.com/d/1-Jy0diO1zQVp67YH35DXq0Uuv6cjY5og=w1600",
-   "https://lh3.googleusercontent.com/d/18_of9ytjA15DxYO3h_w1Swejpj6giZ-b=w1600"
-  ],
-  "date": "",
-  "title": "רחוב שבי ציון, רמת השרון"
  },
  {
   "id": "8xf451",
