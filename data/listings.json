@@ -1,5 +1,69 @@
 [
  {
+  "id": "phyiui",
+  "oldId": "2cab67",
+  "kind": "rent",
+  "status": "להשכרה",
+  "city": "פתח תקווה",
+  "hood": "כפר גנים ב",
+  "street": "יטקובסקי 19",
+  "rooms": "4",
+  "floor": "3",
+  "sqm": "110",
+  "features": [
+   "מרפסת",
+   "ממ\"ד",
+   "מעלית",
+   "חניה"
+  ],
+  "desc": "דירת 4 חדרים מרווחת להשכרה בכפר גנים ב' בפתח תקווה, 110 מ\"ר בקומה 3 מתוך 6, עם מעלית. סלון גדול שמתחבר לפינת אוכל ולמטבח, ובמטבח יש מרפסת שירות. חדר ההורים הוא הממ\"ד, ויש בו שירותי הורים. לילדים יש אמבטיה נפרדת. מרפסת סוכה וחניה. בדירה נשארים תנור בילט אין, כיריים ומקרר. כניסה ב-1.1.2027, לטווח ארוך.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1FzkLKNsMogQpXGyGNo6BarhxV7Y9dfsQ=w1600",
+   "https://lh3.googleusercontent.com/d/18tWuOW1kIQSUptKS03we6Ll0GepnXoW2=w1600",
+   "https://lh3.googleusercontent.com/d/1JBPvOBT19ZD9-euCXh_Z3BvDC5FcoE4Z=w1600",
+   "https://lh3.googleusercontent.com/d/1NUrWlySyFDelA4KP9hIeLmSB3sKTXhYd=w1600",
+   "https://lh3.googleusercontent.com/d/1BiPrvJw41lNgFC36jksw9s_uZ7VPGP2b=w1600",
+   "https://lh3.googleusercontent.com/d/18hlH71hjTVzUyQCBUC0NnU1sWeECEcFh=w1600",
+   "https://lh3.googleusercontent.com/d/1Z3wX9IpGexkdUPsZPfWdeoo0h47HonaZ=w1600",
+   "https://lh3.googleusercontent.com/d/1XT8Ow21_T_BH2Av_Uqrc0RasucZtDx3L=w1600",
+   "https://lh3.googleusercontent.com/d/14tshShtF450E1TE_2bf2_RQrldiV3Qe1=w1600"
+  ],
+  "date": "15.12.2026",
+  "title": "4 חדרים ברחוב יטקובסקי 19, פתח תקווה"
+ },
+ {
+  "id": "8xf6ns",
+  "oldId": "3074d6",
+  "kind": "rent",
+  "status": "להשכרה",
+  "city": "קרית אונו",
+  "hood": "קראון",
+  "street": "לוי אשכול",
+  "rooms": "4",
+  "floor": "15",
+  "sqm": "130",
+  "features": [
+   "מרפסת",
+   "ממ\"ד",
+   "מחסן",
+   "מעלית",
+   "חניה"
+  ],
+  "desc": "4 חדרים פונה מזרחה לנוף ירוק פתוח. חדר הורים מואר, חדר כביסה, ממ\"ד, חניה ומחסן.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1q49i11oMRh3-M5izW7rsFTnWkwxwqhhd=w1600",
+   "https://lh3.googleusercontent.com/d/1GKHelWaxgkesoLEKDhD6xQDaR9hMTwnY=w1600",
+   "https://lh3.googleusercontent.com/d/1zrmI-01rP0xsjmsXZkvTWkscOBs9-B2i=w1600",
+   "https://lh3.googleusercontent.com/d/1zVkWppD7dqSl5LuzMITetvkUW_nq5t8S=w1600",
+   "https://lh3.googleusercontent.com/d/14PN5oA9ZZuSnNND-we7kluH2AGIpPGhj=w1600",
+   "https://lh3.googleusercontent.com/d/1XAODOcT_v7maRVHdNmZZMBHkgYm9kCiW=w1600",
+   "https://lh3.googleusercontent.com/d/11OBmwL6GSM28LVNi57DOhgz0AJJ3nUer=w1600",
+   "https://lh3.googleusercontent.com/d/1ldpffFoc_kKH00rAVk7myyRTBQvwBHb_=w1600"
+  ],
+  "date": "",
+  "title": "4 חדרים ברחוב לוי אשכול, קרית אונו"
+ },
+ {
   "id": "asbjk6",
   "oldId": "6c99bd",
   "kind": "sale",
@@ -28,6 +92,34 @@
   ],
   "date": "13.12.2026",
   "title": "5 חדרים ברחוב שדרות האומנים 1, יהוד"
+ },
+ {
+  "id": "lztml6",
+  "oldId": "5ee59b",
+  "kind": "sale",
+  "status": "למכירה",
+  "city": "אור יהודה",
+  "hood": "רמת פנקס",
+  "street": "בן איש חי",
+  "rooms": "",
+  "floor": "",
+  "sqm": "490",
+  "features": [
+   "חניה"
+  ],
+  "desc": "מגרש נדיר עם בית ישן ברמת פנקס, בשכונה שקטה. כ-490 מ\"ר, אפשר לבנות 2 יחידות עם מרתף.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1b7F_R9Zoo1h8DYMoyKz56qdujZu8faAg=w1600",
+   "https://lh3.googleusercontent.com/d/1W0O3CiBmAHkRfpkmhy7_ScVWyiRQ2CQf=w1600",
+   "https://lh3.googleusercontent.com/d/1Snlbt8AN0h1IhgrarzVefVPLDukC4CUu=w1600",
+   "https://lh3.googleusercontent.com/d/1rOL4pvmMMHIEZlX45sibKMz6m04xfJx9=w1600",
+   "https://lh3.googleusercontent.com/d/1hpgIaoapJo3KijVNxbocJgkFZc9GgAkk=w1600",
+   "https://lh3.googleusercontent.com/d/1N930iO31SCpGVyS6J7DO3T-3_dG34Ac4=w1600",
+   "https://lh3.googleusercontent.com/d/1fsXMRDYiwO-Z9-Q9vp6Wi5LgTItLUQL2=w1600",
+   "https://lh3.googleusercontent.com/d/1B5YotV31v_ZVcFQybvkMw3aC1LzB8082=w1600"
+  ],
+  "date": "",
+  "title": "רחוב בן איש חי, אור יהודה"
  },
  {
   "id": "n2tjpg",
@@ -202,66 +294,6 @@
   ],
   "date": "",
   "title": "3 חדרים ברחוב ים המלח, גני תקווה"
- },
- {
-  "id": "8xf6ns",
-  "oldId": "3074d6",
-  "kind": "rent",
-  "status": "להשכרה",
-  "city": "קרית אונו",
-  "hood": "קראון",
-  "street": "לוי אשכול",
-  "rooms": "4",
-  "floor": "15",
-  "sqm": "130",
-  "features": [
-   "מרפסת",
-   "ממ\"ד",
-   "מחסן",
-   "מעלית",
-   "חניה"
-  ],
-  "desc": "4 חדרים פונה מזרחה לנוף ירוק פתוח. חדר הורים מואר, חדר כביסה, ממ\"ד, חניה ומחסן.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1q49i11oMRh3-M5izW7rsFTnWkwxwqhhd=w1600",
-   "https://lh3.googleusercontent.com/d/1GKHelWaxgkesoLEKDhD6xQDaR9hMTwnY=w1600",
-   "https://lh3.googleusercontent.com/d/1zrmI-01rP0xsjmsXZkvTWkscOBs9-B2i=w1600",
-   "https://lh3.googleusercontent.com/d/1zVkWppD7dqSl5LuzMITetvkUW_nq5t8S=w1600",
-   "https://lh3.googleusercontent.com/d/14PN5oA9ZZuSnNND-we7kluH2AGIpPGhj=w1600",
-   "https://lh3.googleusercontent.com/d/1XAODOcT_v7maRVHdNmZZMBHkgYm9kCiW=w1600",
-   "https://lh3.googleusercontent.com/d/11OBmwL6GSM28LVNi57DOhgz0AJJ3nUer=w1600",
-   "https://lh3.googleusercontent.com/d/1ldpffFoc_kKH00rAVk7myyRTBQvwBHb_=w1600"
-  ],
-  "date": "",
-  "title": "4 חדרים ברחוב לוי אשכול, קרית אונו"
- },
- {
-  "id": "lztml6",
-  "oldId": "5ee59b",
-  "kind": "sale",
-  "status": "למכירה",
-  "city": "אור יהודה",
-  "hood": "רמת פנקס",
-  "street": "בן איש חי",
-  "rooms": "",
-  "floor": "",
-  "sqm": "490",
-  "features": [
-   "חניה"
-  ],
-  "desc": "מגרש נדיר עם בית ישן ברמת פנקס, בשכונה שקטה. כ-490 מ\"ר, אפשר לבנות 2 יחידות עם מרתף.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1b7F_R9Zoo1h8DYMoyKz56qdujZu8faAg=w1600",
-   "https://lh3.googleusercontent.com/d/1W0O3CiBmAHkRfpkmhy7_ScVWyiRQ2CQf=w1600",
-   "https://lh3.googleusercontent.com/d/1Snlbt8AN0h1IhgrarzVefVPLDukC4CUu=w1600",
-   "https://lh3.googleusercontent.com/d/1rOL4pvmMMHIEZlX45sibKMz6m04xfJx9=w1600",
-   "https://lh3.googleusercontent.com/d/1hpgIaoapJo3KijVNxbocJgkFZc9GgAkk=w1600",
-   "https://lh3.googleusercontent.com/d/1N930iO31SCpGVyS6J7DO3T-3_dG34Ac4=w1600",
-   "https://lh3.googleusercontent.com/d/1fsXMRDYiwO-Z9-Q9vp6Wi5LgTItLUQL2=w1600",
-   "https://lh3.googleusercontent.com/d/1B5YotV31v_ZVcFQybvkMw3aC1LzB8082=w1600"
-  ],
-  "date": "",
-  "title": "רחוב בן איש חי, אור יהודה"
  },
  {
   "id": "8xf451",
