@@ -94,4 +94,4 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 1
 
 .video{margin:28px 0 0}
 .video h2{font-size:20px;margin:0 0 12px}
-.video video{display:block;width:100%;max-width:420px;max-height:80vh;margin:0 auto;border-radius:18px;background:#000;aspect-ratio:9/16;object-fit:contain}
+.video video{display:block;height:min(80vh,calc((100vw - 40px) * 16 / 9));width:auto;max-width:100%;aspect-ratio:9/16;margin:0 auto;border-radius:18px;background:#000;object-fit:cover}
