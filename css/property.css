@@ -91,3 +91,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 1
 .gallery img{background:#1D191C}
 .gallery{scroll-behavior:smooth}
 .swipe{direction:ltr;unicode-bidi:isolate}
+
+.video{margin:28px 0 0}
+.video h2{font-size:20px;margin:0 0 12px}
+.video video{display:block;width:100%;max-width:420px;max-height:80vh;margin:0 auto;border-radius:18px;background:#000;aspect-ratio:9/16;object-fit:contain}

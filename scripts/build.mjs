@@ -47,6 +47,8 @@ const KEEP_LINK = { "ראש העין|דרך הציונות 5|2-3|4.5": "12eowt" 
 // The old address keeps working and shows the same page, with canonical pointing to the current link.
 const ALIAS_LINKS = { "jg2n20": "12eowt", "1k22is": "fvalx3" };
 const FLOOR_FIX = { "דרך הציונות 5|4.5": "2-3" };
+// Property videos kept in /video/<name>.mp4 (+ <name>.jpg poster): city|street -> name. One video can serve several apartments in the same building.
+const VIDEOS = { "יהוד|שדרות האומנים 1": "yehud-gedot-5" };
 function linkId(key) {
   if (KEEP_LINK[key]) return KEEP_LINK[key];
   let a = 5381;
@@ -110,7 +112,7 @@ async function toListing(r, i) {
   const title = (rooms ? `${rooms} חדרים${street ? ` ברחוב ${street}` : ""}` : (street ? `רחוב ${street}` : "")) + (city ? (rooms || street ? `, ${city}` : city) : "");
   return {
     id, oldId, kind: k, status, city, hood, street, rooms, floor, sqm, features: feat, desc,
-    photos: await photos(photoCell), date, order: i, title: title || city,
+    photos: await photos(photoCell), video: VIDEOS[`${city}|${street}`] || "", date, order: i, title: title || city,
   };
 }
 
@@ -196,6 +198,8 @@ function propertyPage(l, others) {
       <button class="btn ghost share" type="button" data-url="${pageUrl(l)}" data-title="${esc(`${l.status}: ${l.title}`)}">שיתוף</button>
     </div>
   </section>
+
+  ${l.video ? `<section class="video"><h2>סרטון של הדירה</h2><video controls playsinline preload="metadata" poster="/video/${esc(l.video)}.jpg" aria-label="סרטון: ${esc(l.title)}"><source src="/video/${esc(l.video)}.mp4" type="video/mp4"></video></section>` : ""}
 
   <section class="agent">
     <img src="/img/dikla.jpg" alt="דקלה עוזר" width="720" height="1079" loading="lazy">

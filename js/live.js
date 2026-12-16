@@ -103,7 +103,7 @@
     const built = new Map((await builtP).map(b => [b.id, b]));
     return list.map(({ order, ...l }) => {
       const b = built.get(l.id);
-      return { ...l, photos: b ? b.photos : [], built: !!b };
+      return { ...l, photos: b ? b.photos : [], video: b ? b.video || "" : "", built: !!b };
     });
   }
   async function loadReviews() {
@@ -169,6 +169,7 @@
       <button class="btn ghost share" type="button" data-url="${pageUrl(l)}" data-title="${esc(`${l.status}: ${l.title}`)}">שיתוף</button>
     </div>
   </section>
+  ${l.video ? `<section class="video"><h2>סרטון של הדירה</h2><video controls playsinline preload="metadata" poster="/video/${esc(l.video)}.jpg" aria-label="סרטון: ${esc(l.title)}"><source src="/video/${esc(l.video)}.mp4" type="video/mp4"></video></section>` : ""}
   <section class="agent">
     <img src="/img/dikla.jpg" alt="דקלה עוזר" width="720" height="1079" loading="lazy">
     <div>
