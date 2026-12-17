@@ -1,15 +1,15 @@
 [
  {
-  "id": "stji1",
-  "oldId": "aaa691",
-  "kind": "sale",
-  "status": "למכירה",
-  "city": "יהוד",
-  "hood": "גדות",
-  "street": "שדרות האומנים 1",
-  "rooms": "5",
-  "floor": "10",
-  "sqm": "111",
+  "id": "tbu0bs",
+  "oldId": "a823c6",
+  "kind": "rent",
+  "status": "להשכרה",
+  "city": "קרית אונו",
+  "hood": "קראון",
+  "street": "לוי אשכול",
+  "rooms": "3",
+  "floor": "2",
+  "sqm": "75",
   "features": [
    "מרפסת",
    "ממ\"ד",
@@ -17,18 +17,18 @@
    "מעלית",
    "חניה"
   ],
-  "desc": "דירת 5 חדרים חדשה, שאף אחד עוד לא גר בה, בפרויקט של גינדי בשכונת גדות ביהוד מונוסון. 111 מ\"ר בקומה 10 מתוך 13. מרפסת גדולה במיוחד, ממ\"ד ומיזוג אוויר. לדירה צמודות חניה פרטית ומחסן באותה קומה, ובבניין יש 3 מעליות. הפרויקט ליד סביון וקריית אונו, והרכבת הקלה קרובה. דירה מרווחת למשפחה שרוצה לגור במקום מרכזי.",
+  "desc": "3 חדרים חדשה בקומה 2, לטווח ארוך. מטבח חדש, ממ\"ד, מרפסת שמש וחניה. יותקנו גופי תאורה בכל הדירה. כניסה מיידית.",
   "photos": [
-   "https://lh3.googleusercontent.com/d/1iSlgk0Cy_Xs6Hek4hbqReqsahTpN_NtG=w1600",
-   "https://lh3.googleusercontent.com/d/1ycvh9mz452ij_UhZ-1xsy7WkzHzcsoSp=w1600",
-   "https://lh3.googleusercontent.com/d/1GHFmb3aT3bT6F4DfI9HcjGRwRBRm1MWh=w1600",
-   "https://lh3.googleusercontent.com/d/1XneDwrauSFk_DgjLFJheZPQQKRqgkVYV=w1600",
-   "https://lh3.googleusercontent.com/d/1T3GhK3WeJGm8R6LBxhQXJsYCFx93F6JO=w1600",
-   "https://lh3.googleusercontent.com/d/1KjxT5Lh7a25tlbIk3Q8KiNu1PQSLlfYt=w1600"
+   "https://lh3.googleusercontent.com/d/1e42fFulO8vC_0D4vWgYI0JTs9EhhYIqU=w1600",
+   "https://lh3.googleusercontent.com/d/1sTnCfJbHqXFGbGeHzNyaRcVlCNY1qe6D=w1600",
+   "https://lh3.googleusercontent.com/d/1vXazzHEkBGocgT8yj0M-sADnvbu_SXzj=w1600",
+   "https://lh3.googleusercontent.com/d/1wdMb6iaPNh199o84TG3oZOB9HmL2CezR=w1600",
+   "https://lh3.googleusercontent.com/d/103TnWq8GNU1e0Gqz2z0iB-0uS0IaOGbE=w1600",
+   "https://lh3.googleusercontent.com/d/1S-5bwCRhx4vf1iXo-FCV-g6NzyNg8h2R=w1600"
   ],
-  "video": "yehud-gedot-5",
-  "date": "16.12.2026",
-  "title": "5 חדרים ברחוב שדרות האומנים 1, יהוד"
+  "video": "",
+  "date": "17.12.2026",
+  "title": "3 חדרים ברחוב לוי אשכול, קרית אונו"
  },
  {
   "id": "8xf6ns",
@@ -238,6 +238,37 @@
   "video": "",
   "date": "",
   "title": "6 חדרים ברחוב זליג בס, פתח תקווה"
+ },
+ {
+  "id": "stji1",
+  "oldId": "aaa691",
+  "kind": "sale",
+  "status": "למכירה",
+  "city": "יהוד",
+  "hood": "גדות",
+  "street": "שדרות האומנים 1",
+  "rooms": "5",
+  "floor": "10",
+  "sqm": "111",
+  "features": [
+   "מרפסת",
+   "ממ\"ד",
+   "מחסן",
+   "מעלית",
+   "חניה"
+  ],
+  "desc": "דירת 5 חדרים חדשה, שאף אחד עוד לא גר בה, בפרויקט של גינדי בשכונת גדות ביהוד מונוסון. 111 מ\"ר בקומה 10 מתוך 13. מרפסת גדולה במיוחד, ממ\"ד ומיזוג אוויר. לדירה צמודות חניה פרטית ומחסן באותה קומה, ובבניין יש 3 מעליות. הפרויקט ליד סביון וקריית אונו, והרכבת הקלה קרובה. דירה מרווחת למשפחה שרוצה לגור במקום מרכזי.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1iSlgk0Cy_Xs6Hek4hbqReqsahTpN_NtG=w1600",
+   "https://lh3.googleusercontent.com/d/1ycvh9mz452ij_UhZ-1xsy7WkzHzcsoSp=w1600",
+   "https://lh3.googleusercontent.com/d/1GHFmb3aT3bT6F4DfI9HcjGRwRBRm1MWh=w1600",
+   "https://lh3.googleusercontent.com/d/1XneDwrauSFk_DgjLFJheZPQQKRqgkVYV=w1600",
+   "https://lh3.googleusercontent.com/d/1T3GhK3WeJGm8R6LBxhQXJsYCFx93F6JO=w1600",
+   "https://lh3.googleusercontent.com/d/1KjxT5Lh7a25tlbIk3Q8KiNu1PQSLlfYt=w1600"
+  ],
+  "video": "yehud-gedot-5",
+  "date": "16.12.2026",
+  "title": "5 חדרים ברחוב שדרות האומנים 1, יהוד"
  },
  {
   "id": "tbu67l",
