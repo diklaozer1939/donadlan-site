@@ -31,39 +31,6 @@
   "title": "3 חדרים ברחוב לוי אשכול, קרית אונו"
  },
  {
-  "id": "8xf6ns",
-  "oldId": "3074d6",
-  "kind": "rent",
-  "status": "להשכרה",
-  "city": "קרית אונו",
-  "hood": "קראון",
-  "street": "לוי אשכול",
-  "rooms": "4",
-  "floor": "15",
-  "sqm": "130",
-  "features": [
-   "מרפסת",
-   "ממ\"ד",
-   "מחסן",
-   "מעלית",
-   "חניה"
-  ],
-  "desc": "4 חדרים פונה מזרחה לנוף ירוק פתוח. חדר הורים מואר, חדר כביסה, ממ\"ד, חניה ומחסן.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1q49i11oMRh3-M5izW7rsFTnWkwxwqhhd=w1600",
-   "https://lh3.googleusercontent.com/d/1GKHelWaxgkesoLEKDhD6xQDaR9hMTwnY=w1600",
-   "https://lh3.googleusercontent.com/d/1zrmI-01rP0xsjmsXZkvTWkscOBs9-B2i=w1600",
-   "https://lh3.googleusercontent.com/d/1zVkWppD7dqSl5LuzMITetvkUW_nq5t8S=w1600",
-   "https://lh3.googleusercontent.com/d/14PN5oA9ZZuSnNND-we7kluH2AGIpPGhj=w1600",
-   "https://lh3.googleusercontent.com/d/1XAODOcT_v7maRVHdNmZZMBHkgYm9kCiW=w1600",
-   "https://lh3.googleusercontent.com/d/11OBmwL6GSM28LVNi57DOhgz0AJJ3nUer=w1600",
-   "https://lh3.googleusercontent.com/d/1ldpffFoc_kKH00rAVk7myyRTBQvwBHb_=w1600"
-  ],
-  "video": "",
-  "date": "",
-  "title": "4 חדרים ברחוב לוי אשכול, קרית אונו"
- },
- {
   "id": "asbjk6",
   "oldId": "6c99bd",
   "kind": "sale",
@@ -363,6 +330,39 @@
   "video": "",
   "date": "",
   "title": "3 חדרים ברחוב ים המלח, גני תקווה"
+ },
+ {
+  "id": "8xf6ns",
+  "oldId": "3074d6",
+  "kind": "rent",
+  "status": "להשכרה",
+  "city": "קרית אונו",
+  "hood": "קראון",
+  "street": "לוי אשכול",
+  "rooms": "4",
+  "floor": "15",
+  "sqm": "130",
+  "features": [
+   "מרפסת",
+   "ממ\"ד",
+   "מחסן",
+   "מעלית",
+   "חניה"
+  ],
+  "desc": "4 חדרים פונה מזרחה לנוף ירוק פתוח. חדר הורים מואר, חדר כביסה, ממ\"ד, חניה ומחסן.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1q49i11oMRh3-M5izW7rsFTnWkwxwqhhd=w1600",
+   "https://lh3.googleusercontent.com/d/1GKHelWaxgkesoLEKDhD6xQDaR9hMTwnY=w1600",
+   "https://lh3.googleusercontent.com/d/1zrmI-01rP0xsjmsXZkvTWkscOBs9-B2i=w1600",
+   "https://lh3.googleusercontent.com/d/1zVkWppD7dqSl5LuzMITetvkUW_nq5t8S=w1600",
+   "https://lh3.googleusercontent.com/d/14PN5oA9ZZuSnNND-we7kluH2AGIpPGhj=w1600",
+   "https://lh3.googleusercontent.com/d/1XAODOcT_v7maRVHdNmZZMBHkgYm9kCiW=w1600",
+   "https://lh3.googleusercontent.com/d/11OBmwL6GSM28LVNi57DOhgz0AJJ3nUer=w1600",
+   "https://lh3.googleusercontent.com/d/1ldpffFoc_kKH00rAVk7myyRTBQvwBHb_=w1600"
+  ],
+  "video": "",
+  "date": "",
+  "title": "4 חדרים ברחוב לוי אשכול, קרית אונו"
  },
  {
   "id": "8xf451",
