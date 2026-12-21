@@ -147,38 +147,6 @@
   "title": "4 חדרים ברחוב יטקובסקי 19, פתח תקווה"
  },
  {
-  "id": "qp9gek",
-  "oldId": "db5049",
-  "kind": "sale",
-  "status": "למכירה",
-  "city": "קרית אונו",
-  "hood": "קראון",
-  "street": "הביטחון",
-  "rooms": "4",
-  "floor": "4",
-  "sqm": "120",
-  "features": [
-   "מרפסת",
-   "ממ\"ד",
-   "מחסן",
-   "מעלית"
-  ],
-  "desc": "4 חדרים בבניין אחרי תמ\"א, משופצת. מטבח פתוח לסלון, יחידת הורים גדולה ומרפסת של 14 מ\"ר לנוף פתוח.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1FQzrU1tVkq6bWUuqvPIhUjt-AcakgU6s=w1600",
-   "https://lh3.googleusercontent.com/d/1h-l2h54i9yC-qzD9SRltlFe2iT84j_ns=w1600",
-   "https://lh3.googleusercontent.com/d/15OPy91nq56WbN7CJf5DhIQsQu9xvEVDB=w1600",
-   "https://lh3.googleusercontent.com/d/13AqPbTeyA-p6lgE97iaSBcMtjN2GRxeG=w1600",
-   "https://lh3.googleusercontent.com/d/1xuRnDA1Ttlukb-ukEQb8AECL-8JAT5LY=w1600",
-   "https://lh3.googleusercontent.com/d/1UwYE7nZb6LkAenFK8Pw9WPsVk_9vNcLZ=w1600",
-   "https://lh3.googleusercontent.com/d/1vpjqPdwYyeLgoLRBuWVHOBu1nFfRwOUg=w1600",
-   "https://lh3.googleusercontent.com/d/1V_zr3h5qv-8s4iuZp2lmdqQ3ouK5qxyz=w1600"
-  ],
-  "video": "",
-  "date": "",
-  "title": "4 חדרים ברחוב הביטחון, קרית אונו"
- },
- {
   "id": "ro1638",
   "oldId": "ff2927",
   "kind": "sale",
@@ -971,12 +939,7 @@
    "חניה"
   ],
   "desc": "יחידת דיור",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1mvtmIJRgI-c2IQ6l3Bt4DbPjkxZVDD6W=w1600",
-   "https://lh3.googleusercontent.com/d/14U0P6CZsmrlEyQAMpOJQJTSvueoppSsK=w1600",
-   "https://lh3.googleusercontent.com/d/1Rllzao02sABzwW8m8-YDcWGsSd-hgwIi=w1600",
-   "https://lh3.googleusercontent.com/d/1j50wj07d8Pj9kZFlCzeiN61KjIi5L6j5=w1600"
-  ],
+  "photos": [],
   "video": "",
   "date": "",
   "title": "1 חדרים ברחוב מיכל לייב כץ, פתח תקווה"
