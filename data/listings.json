@@ -31,92 +31,6 @@
   "title": "3 חדרים ברחוב לוי אשכול, קרית אונו"
  },
  {
-  "id": "asbjk6",
-  "oldId": "6c99bd",
-  "kind": "sale",
-  "status": "למכירה",
-  "city": "יהוד",
-  "hood": "גדות",
-  "street": "שדרות האומנים 1",
-  "rooms": "5",
-  "floor": "8",
-  "sqm": "111",
-  "features": [
-   "מרפסת",
-   "ממ\"ד",
-   "מחסן",
-   "מעלית",
-   "חניה"
-  ],
-  "desc": "דירת 5 חדרים חדשה, שאף אחד עוד לא גר בה, בפרויקט של גינדי בשכונת גדות ביהוד מונוסון. 111 מ\"ר בקומה 8 מתוך 13. מרפסת גדולה במיוחד, ממ\"ד ומיזוג אוויר. לדירה צמודות חניה פרטית ומחסן באותה קומה, ובבניין יש 3 מעליות. הפרויקט ליד סביון וקריית אונו, והרכבת הקלה קרובה. דירה מרווחת למשפחה שרוצה לגור במקום מרכזי.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1iSlgk0Cy_Xs6Hek4hbqReqsahTpN_NtG=w1600",
-   "https://lh3.googleusercontent.com/d/1ycvh9mz452ij_UhZ-1xsy7WkzHzcsoSp=w1600",
-   "https://lh3.googleusercontent.com/d/1GHFmb3aT3bT6F4DfI9HcjGRwRBRm1MWh=w1600",
-   "https://lh3.googleusercontent.com/d/1XneDwrauSFk_DgjLFJheZPQQKRqgkVYV=w1600",
-   "https://lh3.googleusercontent.com/d/1T3GhK3WeJGm8R6LBxhQXJsYCFx93F6JO=w1600",
-   "https://lh3.googleusercontent.com/d/1KjxT5Lh7a25tlbIk3Q8KiNu1PQSLlfYt=w1600"
-  ],
-  "video": "yehud-gedot-5",
-  "date": "13.12.2026",
-  "title": "5 חדרים ברחוב שדרות האומנים 1, יהוד"
- },
- {
-  "id": "lztml6",
-  "oldId": "5ee59b",
-  "kind": "sale",
-  "status": "למכירה",
-  "city": "אור יהודה",
-  "hood": "רמת פנקס",
-  "street": "בן איש חי",
-  "rooms": "",
-  "floor": "",
-  "sqm": "490",
-  "features": [
-   "חניה"
-  ],
-  "desc": "מגרש נדיר עם בית ישן ברמת פנקס, בשכונה שקטה. כ-490 מ\"ר, אפשר לבנות 2 יחידות עם מרתף.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1b7F_R9Zoo1h8DYMoyKz56qdujZu8faAg=w1600",
-   "https://lh3.googleusercontent.com/d/1W0O3CiBmAHkRfpkmhy7_ScVWyiRQ2CQf=w1600",
-   "https://lh3.googleusercontent.com/d/1Snlbt8AN0h1IhgrarzVefVPLDukC4CUu=w1600",
-   "https://lh3.googleusercontent.com/d/1rOL4pvmMMHIEZlX45sibKMz6m04xfJx9=w1600",
-   "https://lh3.googleusercontent.com/d/1hpgIaoapJo3KijVNxbocJgkFZc9GgAkk=w1600",
-   "https://lh3.googleusercontent.com/d/1N930iO31SCpGVyS6J7DO3T-3_dG34Ac4=w1600",
-   "https://lh3.googleusercontent.com/d/1fsXMRDYiwO-Z9-Q9vp6Wi5LgTItLUQL2=w1600",
-   "https://lh3.googleusercontent.com/d/1B5YotV31v_ZVcFQybvkMw3aC1LzB8082=w1600"
-  ],
-  "video": "",
-  "date": "",
-  "title": "רחוב בן איש חי, אור יהודה"
- },
- {
-  "id": "n2tjpg",
-  "oldId": "772e15",
-  "kind": "sale",
-  "status": "למכירה",
-  "city": "רמת השרון",
-  "hood": "מורשה",
-  "street": "שבי ציון",
-  "rooms": "",
-  "floor": "",
-  "sqm": "340",
-  "features": [
-   "חניה"
-  ],
-  "desc": "מגרש אחורי של כ-340 מ\"ר מתוך דו-משפחתי, פונה לנוף פתוח. אפשר לבנות מרתף ועוד 2 קומות.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1cnxHn8ZBGoxyRnP5yxxwwqLSLTcKbviJ=w1600",
-   "https://lh3.googleusercontent.com/d/1m8_2iguXeHrsDMQtg2uCE3Ur0y1n1tDv=w1600",
-   "https://lh3.googleusercontent.com/d/11SM4hZNDkc06nSEbTF7JJiH8Y6VvARgc=w1600",
-   "https://lh3.googleusercontent.com/d/1-Jy0diO1zQVp67YH35DXq0Uuv6cjY5og=w1600",
-   "https://lh3.googleusercontent.com/d/18_of9ytjA15DxYO3h_w1Swejpj6giZ-b=w1600"
-  ],
-  "video": "",
-  "date": "",
-  "title": "רחוב שבי ציון, רמת השרון"
- },
- {
   "id": "ro1638",
   "oldId": "ff2927",
   "kind": "sale",
@@ -240,36 +154,6 @@
   "title": "4.5 חדרים ברחוב דרך הציונות 5, ראש העין"
  },
  {
-  "id": "4h2rv4",
-  "oldId": "8df65e",
-  "kind": "rent",
-  "status": "להשכרה",
-  "city": "גני תקווה",
-  "hood": "מרכז הישוב",
-  "street": "ים המלח",
-  "rooms": "3",
-  "floor": "0",
-  "sqm": "100",
-  "features": [
-   "מחסן",
-   "חניה"
-  ],
-  "desc": "בית ישן על מגרש של 1000 מ\"ר, 3 חדרים גדולים ומזגן בכל חדר. לטווח ארוך.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/1ic9G2adNsGxvpnNaVblL8rXwVTkKTk2s=w1600",
-   "https://lh3.googleusercontent.com/d/1toHUxNFEVob_ghBh_3tdNHLuEngwtZ-G=w1600",
-   "https://lh3.googleusercontent.com/d/1W01fjsMflss2qlQ1QGVyisf4Gbd1X6eG=w1600",
-   "https://lh3.googleusercontent.com/d/1yQzwOPTecPTzId3QRr8FR-tkCYkMQPQq=w1600",
-   "https://lh3.googleusercontent.com/d/1qdWGwL-R7CjoD95e1wZdw19oCOjfQtq9=w1600",
-   "https://lh3.googleusercontent.com/d/1SNAI8sX1AjS8o9D_boUZc0BhXJ_VxNYP=w1600",
-   "https://lh3.googleusercontent.com/d/1uJ3x8dO5qYzukXox0fwC4CB1ZaamP04S=w1600",
-   "https://lh3.googleusercontent.com/d/1wlc4RBuRENnuZZ-kISx1FKVe-G6CRMaM=w1600"
-  ],
-  "video": "",
-  "date": "",
-  "title": "3 חדרים ברחוב ים המלח, גני תקווה"
- },
- {
   "id": "8xf6ns",
   "oldId": "3074d6",
   "kind": "rent",
@@ -301,6 +185,92 @@
   "video": "",
   "date": "",
   "title": "4 חדרים ברחוב לוי אשכול, קרית אונו"
+ },
+ {
+  "id": "asbjk6",
+  "oldId": "6c99bd",
+  "kind": "sale",
+  "status": "למכירה",
+  "city": "יהוד",
+  "hood": "גדות",
+  "street": "שדרות האומנים 1",
+  "rooms": "5",
+  "floor": "8",
+  "sqm": "111",
+  "features": [
+   "מרפסת",
+   "ממ\"ד",
+   "מחסן",
+   "מעלית",
+   "חניה"
+  ],
+  "desc": "דירת 5 חדרים חדשה, שאף אחד עוד לא גר בה, בפרויקט של גינדי בשכונת גדות ביהוד מונוסון. 111 מ\"ר בקומה 8 מתוך 13. מרפסת גדולה במיוחד, ממ\"ד ומיזוג אוויר. לדירה צמודות חניה פרטית ומחסן באותה קומה, ובבניין יש 3 מעליות. הפרויקט ליד סביון וקריית אונו, והרכבת הקלה קרובה. דירה מרווחת למשפחה שרוצה לגור במקום מרכזי.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1iSlgk0Cy_Xs6Hek4hbqReqsahTpN_NtG=w1600",
+   "https://lh3.googleusercontent.com/d/1ycvh9mz452ij_UhZ-1xsy7WkzHzcsoSp=w1600",
+   "https://lh3.googleusercontent.com/d/1GHFmb3aT3bT6F4DfI9HcjGRwRBRm1MWh=w1600",
+   "https://lh3.googleusercontent.com/d/1XneDwrauSFk_DgjLFJheZPQQKRqgkVYV=w1600",
+   "https://lh3.googleusercontent.com/d/1T3GhK3WeJGm8R6LBxhQXJsYCFx93F6JO=w1600",
+   "https://lh3.googleusercontent.com/d/1KjxT5Lh7a25tlbIk3Q8KiNu1PQSLlfYt=w1600"
+  ],
+  "video": "yehud-gedot-5",
+  "date": "13.12.2026",
+  "title": "5 חדרים ברחוב שדרות האומנים 1, יהוד"
+ },
+ {
+  "id": "lztml6",
+  "oldId": "5ee59b",
+  "kind": "sale",
+  "status": "למכירה",
+  "city": "אור יהודה",
+  "hood": "רמת פנקס",
+  "street": "בן איש חי",
+  "rooms": "",
+  "floor": "",
+  "sqm": "490",
+  "features": [
+   "חניה"
+  ],
+  "desc": "מגרש נדיר עם בית ישן ברמת פנקס, בשכונה שקטה. כ-490 מ\"ר, אפשר לבנות 2 יחידות עם מרתף.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1b7F_R9Zoo1h8DYMoyKz56qdujZu8faAg=w1600",
+   "https://lh3.googleusercontent.com/d/1W0O3CiBmAHkRfpkmhy7_ScVWyiRQ2CQf=w1600",
+   "https://lh3.googleusercontent.com/d/1Snlbt8AN0h1IhgrarzVefVPLDukC4CUu=w1600",
+   "https://lh3.googleusercontent.com/d/1rOL4pvmMMHIEZlX45sibKMz6m04xfJx9=w1600",
+   "https://lh3.googleusercontent.com/d/1hpgIaoapJo3KijVNxbocJgkFZc9GgAkk=w1600",
+   "https://lh3.googleusercontent.com/d/1N930iO31SCpGVyS6J7DO3T-3_dG34Ac4=w1600",
+   "https://lh3.googleusercontent.com/d/1fsXMRDYiwO-Z9-Q9vp6Wi5LgTItLUQL2=w1600",
+   "https://lh3.googleusercontent.com/d/1B5YotV31v_ZVcFQybvkMw3aC1LzB8082=w1600"
+  ],
+  "video": "",
+  "date": "",
+  "title": "רחוב בן איש חי, אור יהודה"
+ },
+ {
+  "id": "n2tjpg",
+  "oldId": "772e15",
+  "kind": "sale",
+  "status": "למכירה",
+  "city": "רמת השרון",
+  "hood": "מורשה",
+  "street": "שבי ציון",
+  "rooms": "",
+  "floor": "",
+  "sqm": "340",
+  "features": [
+   "חניה"
+  ],
+  "desc": "מגרש אחורי של כ-340 מ\"ר מתוך דו-משפחתי, פונה לנוף פתוח. אפשר לבנות מרתף ועוד 2 קומות.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/1cnxHn8ZBGoxyRnP5yxxwwqLSLTcKbviJ=w1600",
+   "https://lh3.googleusercontent.com/d/1m8_2iguXeHrsDMQtg2uCE3Ur0y1n1tDv=w1600",
+   "https://lh3.googleusercontent.com/d/11SM4hZNDkc06nSEbTF7JJiH8Y6VvARgc=w1600",
+   "https://lh3.googleusercontent.com/d/1-Jy0diO1zQVp67YH35DXq0Uuv6cjY5og=w1600",
+   "https://lh3.googleusercontent.com/d/18_of9ytjA15DxYO3h_w1Swejpj6giZ-b=w1600"
+  ],
+  "video": "",
+  "date": "",
+  "title": "רחוב שבי ציון, רמת השרון"
  },
  {
   "id": "phyiui",
