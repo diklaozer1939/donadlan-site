@@ -57,7 +57,7 @@ function linkId(key) {
 }
 
 function kind(st) {
-  if (st.includes("נמכר") || st.includes("הושכר")) return "closed";
+  if (st.includes("נמכר") || st.includes("הושכר") || st.includes("לא פעיל")) return "closed"; // "לא פעיל": off the market, shown last, without saying sold/rented
   if (st.includes("השכר")) return "rent";
   if (st.includes("מכיר")) return "sale";
   return "other";

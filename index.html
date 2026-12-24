@@ -372,7 +372,7 @@ function card(p){
 }
 function renderProps(f){
   const grid=document.getElementById("grid");
-  const list = PROPS.filter(p=>f==="all"||p.kind===f);
+  const list = PROPS.filter(p=>f==="all"||(p.kind===f&&!(f==="closed"&&p.status.includes("לא פעיל"))));
   document.getElementById("count").textContent = list.length ? `מוצגים ${list.length} נכסים` : "אין נכסים בקטגוריה הזו";
   grid.innerHTML = list.length ? list.map(card).join("") : `<p class="empty">כרגע אין נכסים בקטגוריה הזו. <a href="https://wa.me/${WA}">כתבו לי</a> מה אתם מחפשים.</p>`;
 }
