@@ -31,34 +31,6 @@
   "title": "3 חדרים ברחוב לוי אשכול, קרית אונו"
  },
  {
-  "id": "ro1638",
-  "oldId": "ff2927",
-  "kind": "sale",
-  "status": "למכירה",
-  "city": "פתח תקווה",
-  "hood": "כפר גנים ב",
-  "street": "זליג בס",
-  "rooms": "6",
-  "floor": "6",
-  "sqm": "120",
-  "features": [
-   "מרפסת",
-   "מעלית",
-   "חניה"
-  ],
-  "desc": "דירה גדולה בכפר גנים ב׳ עם סלון מרווח, מרפסת סוכה ובריכה לדיירי הבניין. נוף פתוח, צריכה שיפוץ.",
-  "photos": [
-   "https://lh3.googleusercontent.com/d/11UrXNjjbWO27x73nbCWwrFyBNCGcKVEM=w1600",
-   "https://lh3.googleusercontent.com/d/141RP0_wWrVBvZho1N8wWDnVq4JR-HT7R=w1600",
-   "https://lh3.googleusercontent.com/d/1wLYqbI1J6kMaKj1xTJgoslYa_-dLlOra=w1600",
-   "https://lh3.googleusercontent.com/d/1KgKwAOOMm7eOfb5ZnN9-ErPoDlP8myZQ=w1600",
-   "https://lh3.googleusercontent.com/d/1fWXZh70d_c11pD4xWEqKotVUG4VL2zhb=w1600"
-  ],
-  "video": "",
-  "date": "",
-  "title": "6 חדרים ברחוב זליג בס, פתח תקווה"
- },
- {
   "id": "stji1",
   "oldId": "aaa691",
   "kind": "sale",
@@ -271,6 +243,34 @@
   "video": "",
   "date": "",
   "title": "רחוב שבי ציון, רמת השרון"
+ },
+ {
+  "id": "ro1638",
+  "oldId": "ff2927",
+  "kind": "sale",
+  "status": "למכירה",
+  "city": "פתח תקווה",
+  "hood": "כפר גנים ב",
+  "street": "זליג בס",
+  "rooms": "6",
+  "floor": "6",
+  "sqm": "120",
+  "features": [
+   "מרפסת",
+   "מעלית",
+   "חניה"
+  ],
+  "desc": "דירה גדולה בכפר גנים ב׳ עם סלון מרווח, מרפסת סוכה ובריכה לדיירי הבניין. נוף פתוח, צריכה שיפוץ.",
+  "photos": [
+   "https://lh3.googleusercontent.com/d/11UrXNjjbWO27x73nbCWwrFyBNCGcKVEM=w1600",
+   "https://lh3.googleusercontent.com/d/141RP0_wWrVBvZho1N8wWDnVq4JR-HT7R=w1600",
+   "https://lh3.googleusercontent.com/d/1wLYqbI1J6kMaKj1xTJgoslYa_-dLlOra=w1600",
+   "https://lh3.googleusercontent.com/d/1KgKwAOOMm7eOfb5ZnN9-ErPoDlP8myZQ=w1600",
+   "https://lh3.googleusercontent.com/d/1fWXZh70d_c11pD4xWEqKotVUG4VL2zhb=w1600"
+  ],
+  "video": "",
+  "date": "",
+  "title": "6 חדרים ברחוב זליג בס, פתח תקווה"
  },
  {
   "id": "phyiui",
